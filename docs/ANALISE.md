@@ -1,6 +1,6 @@
 # Análise da arquitetura – Contador de pessoas CGE/AC
 
-Etapa 1 do `PROMPTS-claude-code.md` · branch `cge/analise` · base: commit `9a5976f` (upstream Locus Vision v0.1.0-beta.1)
+Etapa 1 do `docs/PROMPTS-claude-code.md` · branch `cge/analise` · base: commit `9a5976f` (upstream Locus Vision v0.1.0-beta.1)
 Data: 19/12/2026
 
 Este documento descreve o código como ele está hoje, sem nenhuma alteração. Toda afirmação cita `arquivo:linha`.

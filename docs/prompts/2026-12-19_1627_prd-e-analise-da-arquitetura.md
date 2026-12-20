@@ -39,3 +39,11 @@ Log retroativo, gravado em 2026-12-20 para dar trilha ao commit `docs: adiciona 
 > configurei o git, pode commitar
 
 **Intencao:** repetir o commit depois de configurar a identidade do git.
+
+## Prompt 4 — 2026-12-20
+
+> `PROMPTS-claude-code.md` é material de trabalho e ainda não fizemos todas as etapas, pode move-lo para docs, depois disso pode seguir o plano de envio
+
+**Intencao:** mover o roteiro de etapas da raiz para `docs/` antes do envio da branch e do PR para `develop`.
+
+**Inferencias:** a mudanca entra como commit novo em `cge/analise` (ainda nao enviada); `cge/ai-team-1.27.1`, tambem local, e rebaseada sobre ela. A citacao em `docs/ANALISE.md` passa ao caminho novo; as citacoes historicas deste log ficam como foram escritas.
