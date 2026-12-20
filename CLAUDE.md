@@ -6,6 +6,7 @@
 Toda solicitacao que nao comeca por `/` e lida como `/ai-team <solicitacao>`: antes de qualquer outra acao, invoque a skill `ai-team:tech-lead` com o texto literal da solicitacao como argumento; ela assume a persona do Tech Lead nesta sessao e abre a demanda (regras 44 e 49 do protocolo do pacote ai_team).
 
 - Com a demanda ja aberta pelo Tech Lead, resposta a pergunta dele ou ajuste da mesma demanda segue nela; pedido novo abre outra demanda pelo mesmo caminho.
+- Protocolo: base do plugin ai-team (protocolo/AGENTS.md dentro do plugin) + `AGENTS.adaptacoes.md` do projeto (a adaptacao prevalece na regra que cita).
 - Pedido que comeca por `/` segue como digitado; invocacao direta e admitida so para QA Expert, UX Expert e Business Analyst (regra 44).
 - Bloco mantido pelo plugin ai-team (`alinhar-instrucoes.sh`, no inicio da sessao): editar fora dos marcadores.
 <!-- ai-team:roteamento fim -->
